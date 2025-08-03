@@ -1,3 +1,7 @@
+<img width="2818" height="1872" alt="image" src="https://github.com/user-attachments/assets/71e7b328-81cb-40a4-9078-8987cb167f5f" />
+<img width="595" height="841" alt="image" src="https://github.com/user-attachments/assets/673c8b96-7066-4260-ba9b-bce3668f9578" />
+
+
 # Engineering-Design-Analysis-AI-App-for-Manufacturing-
 A comprehensive web-based platform for engineering blueprint analysis, cost estimation, and manufacturability assessment.
 
